@@ -1,4 +1,3 @@
-# -812
 # Random Quote Generator
 
 **Автор:** Плотников Данил  
